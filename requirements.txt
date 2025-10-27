@@ -1,0 +1,13 @@
+streamlit
+# The correct package name for the modern Gemini SDK
+google-genai 
+# Used for loading the .env file
+python-dotenv
+# Used for handling file-like objects (like BytesIO) and general utilities
+Pillow
+# PyPDF2 is no longer strictly necessary since Gemini handles PDF/DOCX extraction directly, 
+# but it's kept here as it was in your original file and is a common utility.
+PyPDF2 
+streamlit-mic-recorder
+sentence-transformers
+faiss-cpu
